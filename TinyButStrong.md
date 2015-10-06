@@ -4,10 +4,10 @@
     SINGLE SHOW
     ============================
     [onshow.msg;strconv=no;noerr;] - Show PHP $msg variable
-	
+
     Example :
     PHP					HTML
-    $amount				[onshow.amount;noerr]
+    $amount				[onshow.amount;noerr;strconv=no;magnet=a]
     $task['monday']		[onshow.task.monday;noerr]
     $obj->param			[onshow.obj.param;noerr]
 
